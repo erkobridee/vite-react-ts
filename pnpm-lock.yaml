@@ -22,8 +22,8 @@ importers:
         specifier: 4.3.5
         version: 4.3.5(vite@8.4.2(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@ternaus/eslint-plugin-react':
-        specifier: 9.0.1
-        version: 9.0.1(eslint@10.10.0(jiti@2.7.0))
+        specifier: 9.0.2
+        version: 9.0.2(eslint@10.10.0(jiti@2.7.0))
       '@types/node':
         specifier: 26.6.11
         version: 26.6.11
@@ -469,8 +469,8 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@ternaus/eslint-plugin-react@9.0.1':
-    resolution: {integrity: sha512-NwwMZRSlWx8f0Lwm0QFDcduKaHa423F8OIckLtp8AXXL6FTgfsznubo0f77INUrV3xe65NX1W4YO5t2E9NjDwA==}
+  '@ternaus/eslint-plugin-react@9.0.2':
+    resolution: {integrity: sha512-RfkMVZRD74omgI96qfAoxc7uHVIpDJDb6KBjkMEgT6M+GxES5RhL2n55/yfTksPjx/qk23qQJKvyo57vmHKCIg==}
     engines: {node: ^24.15.0 || ^26.0.0}
     peerDependencies:
       eslint: ^10.0.0
@@ -1780,7 +1780,7 @@ snapshots:
       tailwindcss: 4.3.5
       vite: 8.4.2(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
 
-  '@ternaus/eslint-plugin-react@9.0.1(eslint@10.10.0(jiti@2.7.0))':
+  '@ternaus/eslint-plugin-react@9.0.2(eslint@10.10.0(jiti@2.7.0))':
     dependencies:
       eslint: 10.10.0(jiti@2.7.0)
 
